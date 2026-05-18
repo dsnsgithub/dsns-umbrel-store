@@ -1,0 +1,36 @@
+manifestVersion: 1
+id: dsns-posthog
+category: analytics
+name: PostHog
+version: "1.0.0"
+tagline: Self-hosted product analytics platform
+icon: https://posthog.com/brand/posthog-logo-150x150.png
+description: >-
+  PostHog is an open-source product analytics platform you can self-host. It
+  helps you understand user behavior with events, funnels, retention, session
+  recordings, feature flags, experiments, surveys, and more — all in one place.
+
+
+  This app runs the official PostHog "hobby" stack (Postgres, Redis,
+  ClickHouse, Kafka, Zookeeper, and MinIO object storage) on your Umbrel.
+
+  After installation, open the web UI to create the first admin account. The
+  first user to sign up becomes the instance owner.
+
+
+  Note: PostHog is resource-intensive. At least 4 GB of free RAM and a few GB
+  of free disk space are recommended.
+releaseNotes: >-
+  Initial release of the PostHog Umbrel app.
+developer: PostHog
+website: https://posthog.com
+dependencies: []
+repo: https://github.com/PostHog/posthog
+support: https://github.com/dsnsgithub/dsns-umbrel-store/issues
+port: 8127
+gallery: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+submitter: DSNS
+submission: https://github.com/dsnsgithub/dsns-umbrel-store
